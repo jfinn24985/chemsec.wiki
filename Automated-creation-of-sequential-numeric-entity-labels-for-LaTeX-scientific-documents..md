@@ -1,9 +1,9 @@
 # Abstract
 
-A cross-reference system designed for an arbitrary set of items. Generates a
-document-order set of consecutive number labels that can be cross-referenced any-
-where in the document. The motivating example is labeling chemical structures
-in a scientific document.
+A LaTeX cross-reference package system designed for an arbitrary set of items. 
+Generates a document-order set of consecutive number labels that can be 
+cross-referenced anywhere in the document. The motivating example is 
+labeling chemical structures in a scientific document.
 
 # Usage
 
